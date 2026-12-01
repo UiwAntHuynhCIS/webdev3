@@ -12,7 +12,7 @@ $roster = json_decode(file_get_contents(JPATH_ROOT . '/images/champions/roster.j
   <p data-empty hidden>No champions match your search.</p>
   <ul class="field-grid">
     <?php foreach ($roster as $champion): ?>
-      <li><button type="button" data-name="<?= htmlspecialchars($champion['name'], ENT_QUOTES) ?>"><img src="<?= $root ?>/images/champions/<?= rawurlencode($champion['id']) ?>.png" alt="" loading="lazy" width="160" height="100"><span><?= htmlspecialchars($champion['name']) ?></span></button></li>
+      <li><button type="button" data-name="<?= htmlspecialchars($champion['name'], ENT_QUOTES) ?>"><img src="<?= $root ?>/images/champions/gallery/<?= rawurlencode($champion['id']) ?>.png" alt="" loading="lazy" width="512" height="512"><span><?= htmlspecialchars($champion['name']) ?></span></button></li>
     <?php endforeach; ?>
   </ul>
   <dialog aria-label="Champion portrait"><form method="dialog"><button>Close</button></form><img alt=""><h2></h2></dialog>

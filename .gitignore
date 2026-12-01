@@ -17,3 +17,4 @@
 !/joomla/templates/
 /joomla/templates/*
 !/joomla/templates/fieldguide/
+!/joomla/tools/

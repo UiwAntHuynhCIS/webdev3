@@ -9,3 +9,7 @@ main.shell{padding-block:clamp(1.5rem,4vw,3.7rem)}h1,h2,h3{font-family:Georgia,s
 .banner-art:before,.banner-art:after{content:"";position:absolute;inset:25%;border:1px solid #e9ce87a6}
 .banner-art:after{inset:39%;background:#e9ce87}
 @media(max-width:560px){.banner-lead .banner-art{opacity:.45}}
+
+[data-gallery] .field-grid img{aspect-ratio:1}
+[data-gallery] dialog img{width:min(100%,512px);margin-inline:auto}
+.original-builder{display:block;width:100%;border:1px solid var(--line);border-radius:.65rem;background:var(--panel)}
