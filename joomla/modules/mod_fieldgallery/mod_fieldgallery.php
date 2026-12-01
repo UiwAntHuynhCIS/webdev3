@@ -1,0 +1,19 @@
+<?php
+defined('_JEXEC') or die;
+use Joomla\CMS\Factory;
+use Joomla\CMS\Uri\Uri;
+Factory::getApplication()->getDocument()->getWebAssetManager()
+    ->registerAndUseScript('fieldguide.gallery', 'modules/mod_fieldgallery/gallery.js', [], ['defer' => true]);
+$root = Uri::root(true);
+$roster = json_decode(file_get_contents(JPATH_ROOT . '/images/champions/roster.json'), true, 512, JSON_THROW_ON_ERROR);
+?>
+<section data-gallery>
+  <div class="tools"><label>Search portraits <input type="search" data-search></label></div>
+  <p data-empty hidden>No champions match your search.</p>
+  <ul class="field-grid">
+    <?php foreach ($roster as $champion): ?>
+      <li><button type="button" data-name="<?= htmlspecialchars($champion['name'], ENT_QUOTES) ?>"><img src="<?= $root ?>/images/champions/<?= rawurlencode($champion['id']) ?>.png" alt="" loading="lazy" width="160" height="100"><span><?= htmlspecialchars($champion['name']) ?></span></button></li>
+    <?php endforeach; ?>
+  </ul>
+  <dialog aria-label="Champion portrait"><form method="dialog"><button>Close</button></form><img alt=""><h2></h2></dialog>
+</section>

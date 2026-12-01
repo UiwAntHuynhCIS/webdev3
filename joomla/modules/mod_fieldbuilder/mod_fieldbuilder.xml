@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade"><name>Team Builder</name><version>1.0.0</version><description>Select champions and compare their traits.</description><files><filename module="mod_fieldbuilder">mod_fieldbuilder.php</filename><filename>builder.js</filename></files></extension>

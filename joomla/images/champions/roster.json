@@ -1,0 +1,615 @@
+[
+  {
+    "id": "Akali",
+    "name": "Akali",
+    "classes": [
+      "Quickstriker"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Ambessa",
+    "name": "Ambessa",
+    "classes": [
+      "Quickstriker"
+    ],
+    "origins": [
+      "Conqueror",
+      "Emissary"
+    ]
+  },
+  {
+    "id": "Amumu",
+    "name": "Amumu",
+    "classes": [
+      "Watcher"
+    ],
+    "origins": [
+      "Automata"
+    ]
+  },
+  {
+    "id": "Blitzcrank",
+    "name": "Blitzcrank",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Automata"
+    ]
+  },
+  {
+    "id": "Caitlyn",
+    "name": "Caitlyn",
+    "classes": [
+      "Sniper"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Camille",
+    "name": "Camille",
+    "classes": [
+      "Ambusher"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Cassiopeia",
+    "name": "Cassiopeia",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Black Rose"
+    ]
+  },
+  {
+    "id": "Corki",
+    "name": "Corki",
+    "classes": [
+      "Artillerist"
+    ],
+    "origins": [
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Darius",
+    "name": "Darius",
+    "classes": [
+      "Watcher"
+    ],
+    "origins": [
+      "Conqueror"
+    ]
+  },
+  {
+    "id": "Draven",
+    "name": "Draven",
+    "classes": [
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Conqueror"
+    ]
+  },
+  {
+    "id": "DrMundo",
+    "name": "Dr. Mundo",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Experiment"
+    ]
+  },
+  {
+    "id": "Ekko",
+    "name": "Ekko",
+    "classes": [
+      "Ambusher"
+    ],
+    "origins": [
+      "Firelight",
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Elise",
+    "name": "Elise",
+    "classes": [
+      "Bruiser",
+      "Form Swapper"
+    ],
+    "origins": [
+      "Black Rose"
+    ]
+  },
+  {
+    "id": "Ezreal",
+    "name": "Ezreal",
+    "classes": [
+      "Artillerist"
+    ],
+    "origins": [
+      "Academy",
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Gangplank",
+    "name": "Gangplank",
+    "classes": [
+      "Form Swapper",
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Garen",
+    "name": "Garen",
+    "classes": [
+      "Watcher"
+    ],
+    "origins": [
+      "Emissary"
+    ]
+  },
+  {
+    "id": "Heimerdinger",
+    "name": "Heimerdinger",
+    "classes": [
+      "Visionary"
+    ],
+    "origins": [
+      "Academy"
+    ]
+  },
+  {
+    "id": "Illaoi",
+    "name": "Illaoi",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Irelia",
+    "name": "Irelia",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Jayce",
+    "name": "Jayce",
+    "classes": [
+      "Form Swapper"
+    ],
+    "origins": [
+      "Academy"
+    ]
+  },
+  {
+    "id": "Jinx",
+    "name": "Jinx",
+    "classes": [
+      "Ambusher"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "KogMaw",
+    "name": "Kog'Maw",
+    "classes": [
+      "Sniper"
+    ],
+    "origins": [
+      "Automata"
+    ]
+  },
+  {
+    "id": "LeBlanc",
+    "name": "LeBlanc",
+    "classes": [
+      "Sorcerer"
+    ],
+    "origins": [
+      "Black Rose"
+    ]
+  },
+  {
+    "id": "Leona",
+    "name": "Leona",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Academy"
+    ]
+  },
+  {
+    "id": "Loris",
+    "name": "Loris",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Lux",
+    "name": "Lux",
+    "classes": [
+      "Sorcerer"
+    ],
+    "origins": [
+      "Academy"
+    ]
+  },
+  {
+    "id": "Maddie",
+    "name": "Maddie",
+    "classes": [
+      "Sniper"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Malzahar",
+    "name": "Malzahar",
+    "classes": [
+      "Visionary"
+    ],
+    "origins": [
+      "Automata"
+    ]
+  },
+  {
+    "id": "Mordekaiser",
+    "name": "Mordekaiser",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Conqueror"
+    ]
+  },
+  {
+    "id": "Morgana",
+    "name": "Morgana",
+    "classes": [
+      "Visionary"
+    ],
+    "origins": [
+      "Black Rose"
+    ]
+  },
+  {
+    "id": "Nami",
+    "name": "Nami",
+    "classes": [
+      "Sorcerer"
+    ],
+    "origins": [
+      "Emissary"
+    ]
+  },
+  {
+    "id": "Nocturne",
+    "name": "Nocturne",
+    "classes": [
+      "Quickstriker"
+    ],
+    "origins": [
+      "Automata"
+    ]
+  },
+  {
+    "id": "NunuWillump",
+    "name": "Nunu & Willump",
+    "classes": [
+      "Bruiser",
+      "Visionary"
+    ],
+    "origins": [
+      "Experiment"
+    ]
+  },
+  {
+    "id": "Powder",
+    "name": "Powder",
+    "classes": [
+      "Ambusher"
+    ],
+    "origins": [
+      "Family",
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Rell",
+    "name": "Rell",
+    "classes": [
+      "Sentinel",
+      "Visionary"
+    ],
+    "origins": [
+      "Conqueror"
+    ]
+  },
+  {
+    "id": "RenataGlasc",
+    "name": "Renata Glasc",
+    "classes": [
+      "Visionary"
+    ],
+    "origins": [
+      "Chem-Baron"
+    ]
+  },
+  {
+    "id": "Renni",
+    "name": "Renni",
+    "classes": [
+      "Bruiser"
+    ],
+    "origins": [
+      "Chem-Baron"
+    ]
+  },
+  {
+    "id": "Rumble",
+    "name": "Rumble",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Junker King",
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Scar",
+    "name": "Scar",
+    "classes": [
+      "Watcher"
+    ],
+    "origins": [
+      "Firelight"
+    ]
+  },
+  {
+    "id": "Sett",
+    "name": "Sett",
+    "classes": [
+      "Bruiser"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Sevika",
+    "name": "Sevika",
+    "classes": [
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Chem-Baron",
+      "High-Roller"
+    ]
+  },
+  {
+    "id": "Silco",
+    "name": "Silco",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Chem-Baron"
+    ]
+  },
+  {
+    "id": "Singed",
+    "name": "Singed",
+    "classes": [
+      "Sentinel"
+    ],
+    "origins": [
+      "Chem-Baron"
+    ]
+  },
+  {
+    "id": "Smeech",
+    "name": "Smeech",
+    "classes": [
+      "Ambusher"
+    ],
+    "origins": [
+      "Chem-Baron"
+    ]
+  },
+  {
+    "id": "Steb",
+    "name": "Steb",
+    "classes": [
+      "Bruiser"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Swain",
+    "name": "Swain",
+    "classes": [
+      "Form Swapper",
+      "Sorcerer"
+    ],
+    "origins": [
+      "Conqueror"
+    ]
+  },
+  {
+    "id": "Tristana",
+    "name": "Tristana",
+    "classes": [
+      "Artillerist"
+    ],
+    "origins": [
+      "Emissary"
+    ]
+  },
+  {
+    "id": "Trundle",
+    "name": "Trundle",
+    "classes": [
+      "Bruiser"
+    ],
+    "origins": [
+      "Scrap"
+    ]
+  },
+  {
+    "id": "TwistedFate",
+    "name": "Twisted Fate",
+    "classes": [
+      "Quickstriker"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Twitch",
+    "name": "Twitch",
+    "classes": [
+      "Sniper"
+    ],
+    "origins": [
+      "Experiment"
+    ]
+  },
+  {
+    "id": "Urgot",
+    "name": "Urgot",
+    "classes": [
+      "Artillerist",
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Experiment"
+    ]
+  },
+  {
+    "id": "Vander",
+    "name": "Vander",
+    "classes": [
+      "Watcher"
+    ],
+    "origins": [
+      "Family"
+    ]
+  },
+  {
+    "id": "Vex",
+    "name": "Vex",
+    "classes": [
+      "Visionary"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Vi",
+    "name": "Vi",
+    "classes": [
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Enforcer"
+    ]
+  },
+  {
+    "id": "Violet",
+    "name": "Violet",
+    "classes": [
+      "Pit Fighter"
+    ],
+    "origins": [
+      "Family"
+    ]
+  },
+  {
+    "id": "Vladimir",
+    "name": "Vladimir",
+    "classes": [
+      "Sorcerer",
+      "Watcher"
+    ],
+    "origins": [
+      "Black Rose"
+    ]
+  },
+  {
+    "id": "Zeri",
+    "name": "Zeri",
+    "classes": [
+      "Sniper"
+    ],
+    "origins": [
+      "Firelight"
+    ]
+  },
+  {
+    "id": "Ziggs",
+    "name": "Ziggs",
+    "classes": [
+      "Dominator"
+    ],
+    "origins": [
+      "Scrap"
+    ]
+  },
+  {
+    "id": "Zoe",
+    "name": "Zoe",
+    "classes": [
+      "Sorcerer"
+    ],
+    "origins": [
+      "Rebel"
+    ]
+  },
+  {
+    "id": "Zyra",
+    "name": "Zyra",
+    "classes": [
+      "Sorcerer"
+    ],
+    "origins": [
+      "Experiment"
+    ]
+  }
+]

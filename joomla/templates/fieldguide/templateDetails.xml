@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+  <name>fieldguide</name><version>1.0.0</version><description>TFT Field Guide theme</description>
+  <files><filename>index.php</filename><filename>templateDetails.xml</filename><filename>fieldguide.css</filename></files>
+  <positions><position>menu</position><position>banner</position><position>field-tools</position></positions>
+</extension>
