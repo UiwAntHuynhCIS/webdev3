@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<fieldset name="image_modal" class="testimonial-subform">
+		<field name="jtcimage" type="media" default="" label="JT_PLAYLIST_IMG"  description="JT_PLAYLIST_IMG_DESC" size="30" />
+		<field name="title" type="text" size="60" default="" label="JT_PLAYLIST_NAME" description="JT_PLAYLIST_NAME_DESC" />
+		<field name="source" type="text" default="" label="JT_PLAYLIST_ITEMLINK" description="JT_PLAYLIST_ITEMLINK_DESC" />
+		<field name="description" type="textarea" default="" label="JT_PLAYLIST_ITEM_DESCRIPTION" description="JT_PLAYLIST_ITEM_DESCRIPTION_DESC" published="1"/>	
+	</fieldset>
+</form>

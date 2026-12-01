@@ -8,9 +8,18 @@ TFT Field Guide is an unofficial Teamfight Tactics fan site based on the Into th
 2. Search for Jinx, open the portrait, and close it.
 3. Open Guide from the main menu and show the Enforcer example.
 4. Open Team Builder and drag Steb, Loris, and Maddie into the team area. The shared Enforcer count reaches three. Save the composition, reset the board, and load it again.
-5. In Joomla Administrator, show Content → Articles, Components → Banners, Content → Site Modules, and System → Site Template Styles.
+5. In the Gallery, open any champion portrait and choose Easy (3×3), Normal (4×4), or Hard (5×5). Back to portrait returns to the full-size image.
+6. In Joomla Administrator, show Content → Articles, Components → Banners, Content → Site Modules, and System → Site Template Styles.
 
 Champion Gallery is a custom Joomla module. The Team Builder article embeds the original standalone PHP app, which stores compositions in the Joomla project database. Field Guide is the active custom site template. Joomla's Banners component and module supply the homepage banner.
+
+[Geek Sliding Puzzle](https://www.joomlageek.com/free-product/module-geek-puzzle) powers the sliding puzzle inside the Gallery’s portrait viewer.
+
+Regular Labs’ [What? Nothing!](https://regularlabs.com/whatnothing) plugin is installed and enabled. It intentionally adds no visible feature.
+
+[JT Playlist](https://joomlatema.net/free-extensions/jt-playlist.html) plays the Field Guide Soundtrack on Home and Gallery. Playback starts when the visitor presses Play, selects a track, or enables the player’s Autoplay control. Edit it under Content → Site Modules.
+
+The soundtrack uses all seven MP3s supplied in the WD2 Midterm project archive.
 
 ## Local workspace preview
 
@@ -20,10 +29,10 @@ If those local processes have stopped, run `powershell -ExecutionPolicy Bypass -
 
 ## Restore the project ZIP
 
-1. Extract the archive. Its `joomla` directory is the site root. Serve it using Apache with PHP 8.3 or a compatible Joomla 5 environment.
+1. Extract the archive. Its `joomla` directory is the site root. Serve it using Apache with PHP 8.3 or a compatible Joomla 6 environment.
 2. Create a fresh MySQL or MariaDB database, then import `database.sql` into it. Keep the imported `tft_` table prefix.
 3. Copy `joomla/configuration.php.example` to `joomla/configuration.php`. Set `host`, `user`, `password`, and `db` to the database connection values. Set `secret` to a fresh random string. The configuration derives the log and temporary locations from the site directory.
 4. Open Joomla Administrator at `/administrator/`. Sign in as `admin` with password `admin`.
 5. Open the location where Apache serves the site, for example `http://localhost/joomla/` if `joomla` is under the web root.
 
-The backup contains Joomla 5.4.11, the installed extensions, champion images, and the database content. It uses query-string routing so it works without Apache rewrite rules.
+The backup contains Joomla 6.2.1, the installed extensions, champion images, and the database content. It uses query-string routing so it works without Apache rewrite rules.

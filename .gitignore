@@ -9,11 +9,14 @@
 !/joomla/images/
 /joomla/images/*
 !/joomla/images/champions/
+!/joomla/images/music/
 /joomla/images/champions/*.png
 !/joomla/modules/
 /joomla/modules/*
 !/joomla/modules/mod_fieldgallery/
 !/joomla/modules/mod_fieldbuilder/
+!/joomla/modules/mod_geekpuzzle/
+!/joomla/modules/mod_jt_playlist/
 !/joomla/templates/
 /joomla/templates/*
 !/joomla/templates/fieldguide/

@@ -1,0 +1,18 @@
+.geek-puzzle {
+}
+
+.geek-puzzle > canvas {
+	border: 1px solid #333;
+	clear: both;
+	float: left;
+}
+
+.geek-puzzle > .img-preview {
+	display: inline-block;
+	width: auto;
+	float: left;
+	margin: 0 10px;
+}
+.geek-puzzle > .img-preview > img {
+	width: 200px;
+}

@@ -13,3 +13,13 @@ main.shell{padding-block:clamp(1.5rem,4vw,3.7rem)}h1,h2,h3{font-family:Georgia,s
 [data-gallery] .field-grid img{aspect-ratio:1}
 [data-gallery] dialog img{width:min(100%,512px);margin-inline:auto}
 .original-builder{display:block;width:100%;border:1px solid var(--line);border-radius:.65rem;background:var(--panel)}
+
+.geek-puzzle{display:flex;align-items:flex-start;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem}
+.geek-puzzle>canvas{display:block;width:min(100%,512px);height:auto;border:1px solid var(--line);border-radius:.45rem;cursor:pointer}
+.geek-puzzle>.img-preview{margin:0;width:min(42%,200px)}
+.geek-puzzle>.img-preview>img{display:block;width:100%;height:auto;border-radius:.45rem}
+[data-gallery] dialog h2{margin-bottom:.25rem}
+[data-gallery] dialog img.puzzle-reference{width:5rem;margin:.4rem auto}
+.gallery-puzzle canvas{display:block;width:min(100%,512px);height:auto;margin:auto;border:1px solid var(--line);border-radius:.45rem;cursor:pointer}
+.gallery-difficulty{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 0;padding:.55rem .75rem .75rem;border:1px solid var(--line);border-radius:.45rem}
+.gallery-difficulty button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}

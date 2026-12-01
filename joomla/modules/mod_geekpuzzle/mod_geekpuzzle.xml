@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.1" client="site" method="upgrade">
+	<name>Geek Puzzle</name>
+	<author>JoomlaGeek</author>
+	<creationDate>August 2016</creationDate>
+	<copyright>Copyright (C) 2015-2025 JoomlaGeek. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomlageek.com</authorEmail>
+	<authorUrl>www.joomlageek.com</authorUrl>
+	<version>1.1.0</version>
+	<description>
+		<![CDATA[
+		<p>Solves the puzzle to unlock content.</p>
+
+		<p>
+		<a href="https://www.joomlageek.com/free-product/module-geek-puzzle" target="_blank" title="Product Info">Product Info</a>
+		| <a href="https://www.joomlageek.com/free-product/module-geek-puzzle#changelog" target="_blank" title="Changelog">Changelog</a>
+		| <a href="https://www.joomlageek.com/documentation/module-geek-puzzle" target="_blank" title="Documentation">Documentation</a>
+		| <a href="https://www.joomlageek.com/forum/module-geek-puzzle" target="_blank" title="Forum">Forum</a>
+		</p>
+		<p>Copyright &copy; 2015-2025 <a href="https://www.joomlageek.com/" target="_blank" title="Visit JoomlaGeek.com">JoomlaGeek.com</a></p>
+		]]>
+	</description>
+	<updateservers>
+		<!-- Note: No spaces or linebreaks allowed between the server tags -->
+		<server type="extension" name="Geek Sliding Puzzle - Update Site"><![CDATA[http://update.joomlageek.com/mod_geekpuzzle.xml]]></server>
+	</updateservers>
+	<files>
+		<filename module="mod_geekpuzzle">mod_geekpuzzle.php</filename>
+		<folder>assets</folder>
+		<folder>fields</folder>
+		<folder>tmpl</folder>
+		<filename>index.html</filename>
+		<filename>helper.php</filename>
+		<filename>mod_geekpuzzle.xml</filename>
+	</files>
+	<languages>
+		<language tag="en-GB">en-GB.mod_geekpuzzle.ini</language>
+		<language tag="en-GB">en-GB.mod_geekpuzzle.sys.ini</language>
+	</languages>
+	<help url="MOD_GEEKPUZZLE_HELP_URL" />
+	<config>
+		<fields name="params">
+			<fieldset name="basic"
+					  addfieldpath="/modules/mod_geekpuzzle/fields/">
+				<field name="level"
+					type="list"
+					default="4"
+					label="MOD_GEEKPUZZLE_LEVEL_LABEL"
+					description="MOD_GEEKPUZZLE_LEVEL_DESC">
+					<option value="3">MOD_GEEKPUZZLE_EASY_3X3</option>
+					<option value="4">MOD_GEEKPUZZLE_NORMAL_4X4</option>
+					<option value="5">MOD_GEEKPUZZLE_HARD_5X5</option>
+				</field>
+				<field name="width"
+					type="text"
+					filter="INT"
+					default="480"
+					label="MOD_GEEKPUZZLE_WIDTH_LABEL"
+					description="MOD_GEEKPUZZLE_WIDTH_DESC"/>
+				<field name="height"
+					type="text"
+					filter="INT"
+					default="480"
+					label="MOD_GEEKPUZZLE_HEIGHT_LABEL"
+					description="MOD_GEEKPUZZLE_HEIGHT_DESC"/>
+				<field name="border"
+					type="radio"
+					class="btn-group btn-yes-no"
+					default="1"
+					label="MOD_GEEKPUZZLE_BORDER_LABEL"
+					description="MOD_GEEKPUZZLE_BORDER_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				<field name="empty_tile_color"
+					type="color"
+					default="#FFFFFF"
+					label="MOD_GEEKPUZZLE_EMPTY_TILE_COLOR_LABEL"
+					description="MOD_GEEKPUZZLE_EMPTY_TILE_COLOR_DESC"/>
+				<field name="message"
+					type="textarea"
+					filter="string"
+					default="You solved it!"
+					class="input-xxlarge"
+					label="MOD_GEEKPUZZLE_MESSAGE_LABEL"
+					description="MOD_GEEKPUZZLE_MESSAGE_DESC"/>
+				<field name="source_mode"
+					type="list"
+					default="select"
+					label="MOD_GEEKPUZZLE_SOURCE_MODE_LABEL"
+					description="MOD_GEEKPUZZLE_SOURCE_MODE_DESC">
+					<option value="select">MOD_GEEKPUZZLE_SELECTED_IMAGES</option>
+					<option value="folder">MOD_GEEKPUZZLE_IMAGE_FOLDER</option>
+				</field>
+				<field name="folder"
+					type="FolderList"
+					directory="../images/"
+					hide_none="0"
+					hide_default="1"
+					recursive="1"
+					label="MOD_GEEKPUZZLE_FOLDER_LABEL"
+					description="MOD_GEEKPUZZLE_FOLDER_DESC"/>
+				<field name="image1"
+					type="media"
+					label="MOD_GEEKPUZZLE_IMAGE1_LABEL"
+					description="MOD_GEEKPUZZLE_IMAGE1_DESC"
+					/>
+				<field name="image2"
+					type="media"
+					label="MOD_GEEKPUZZLE_IMAGE2_LABEL"
+					description="MOD_GEEKPUZZLE_IMAGE2_DESC"
+					/>
+				<field name="image3"
+					type="media"
+					label="MOD_GEEKPUZZLE_IMAGE3_LABEL"
+					description="MOD_GEEKPUZZLE_IMAGE3_DESC"
+					/>
+				<field name="image4"
+					type="media"
+					label="MOD_GEEKPUZZLE_IMAGE4_LABEL"
+					description="MOD_GEEKPUZZLE_IMAGE4_DESC"
+					/>
+				<field name="image5"
+					type="media"
+					label="MOD_GEEKPUZZLE_IMAGE5_LABEL"
+					description="MOD_GEEKPUZZLE_IMAGE5_DESC"
+					/>
+
+				<!--dependencies-->
+				<field
+					name="dependentselect"
+					type="dependentselect">
+					<option element="source_mode" value="folder">folder</option>
+					<option element="source_mode" value="select">image1,image2,image3,image4,image5</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

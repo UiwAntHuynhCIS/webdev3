@@ -1,7 +1,9 @@
 <?php
 defined('_JEXEC') or die;
 use Joomla\CMS\Uri\Uri;
-$this->getWebAssetManager()->registerAndUseStyle('template.fieldguide', 'templates/fieldguide/fieldguide.css');
+$this->getWebAssetManager()
+    ->useStyle('fontawesome')
+    ->registerAndUseStyle('template.fieldguide', 'templates/fieldguide/fieldguide.css');
 ?>
 <!doctype html>
 <html lang="<?= $this->language ?>" dir="<?= $this->direction ?>">

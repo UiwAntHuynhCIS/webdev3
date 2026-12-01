@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension
+	type="module"
+	client="site"
+	method="upgrade">
+	<name>JT Playlist</name>
+ <creationDate>Apr 2023</creationDate>
+    <author>Joomlatema.net</author>
+    <copyright>JoomlaTema</copyright>
+	<license>GPLv3 http://www.gnu.org/licenses/gpl-3.0.html</license>
+    <authorEmail>admin@joomlatema.net</authorEmail>
+    <authorUrl>http://www.joomlatema.net</authorUrl>
+    <version>1.7</version>
+	<description><![CDATA[ <link href="../modules/mod_jt_playlist/css/admin.css" rel="stylesheet" type="text/css" media="all" />
+	<p style="color:#444;"><strong>JT Playlist</strong> Joomla  Module is a powerful and easy-to-use music player that allows you to play almost all types of music files from your local folder or from remote sources. It supports a wide range of audio formats, including MP3, WAV, FLAC, and more. Additionally, it comes with a cover image feature, which allows you to add cover images for all your music files, stored in the covers folder. With its intuitive interface and easy-to-use controls, the JT Playlist module is the perfect solution for anyone looking to add a professional and feature-rich music player to their Joomla website.</p>
+</p>
+</p>]]></description>
+	<files>
+		<filename module="mod_jt_playlist">mod_jt_playlist.php</filename>
+		<folder>tmpl</folder>
+		<folder>language</folder>
+		<folder>audio</folder>
+		<folder>css</folder>
+		<folder>field</folder>
+		<filename>index.html</filename>		
+		<filename>mod_jt_playlist.xml</filename>
+	</files>
+		<updateservers>
+        <server type="extension" priority="1" name="JT Playlist Updates">https://joomlatema.net/update_server/joomla4/jt_playlist.xml</server>
+    </updateservers>
+	<languages>
+		<language tag="en-GB">language/en-GB.mod_jt_playlist.ini</language>
+		<language tag="tr-TR">language/tr-TR.mod_jt_playlist.ini</language>
+	</languages>
+<config>
+		<fields name="params">
+			<fieldset name="GENERAL SETTINGS" label="JT_PLAYLIST_GENERAL_SETTINGS">
+			<field name="modulepadding" type="text" default="20px 20px 20px 20px" label="JT_PLAYLIST_MODULE_PADDING" description="JT_PLAYLIST_MODULE_PADDING_DESC" />
+			<field name="PlayListPadding" type="text" default="20px 20px 20px 20px" label="JT_PLAYLIST_PLAYLIST_PADDING" description="JT_PLAYLIST_PLAYLIST_PADDING_DESC" />
+			<field name="PlayListBorder" type="text" showon="modulestyle:customstyle" default="1px solid #282c31" label="JT_PLAYLIST_PLAYLIST_BORDER" description="JT_PLAYLIST_PLAYLIST_BORDER_DESC" />
+			<field name="PlayListBorderRad" type="text" default="20px" label="JT_PLAYLIST_PLAYLIST_BORDERRADIUS" description="JT_PLAYLIST_PLAYLIST_BORDERRADIUS_DESC" />
+			<field name="modulestyle" type="list" class="btn-group"  default="style1" label="JT_PLAYLIST_MODULESTYLE" description="JT_PLAYLIST_MODULESTYLE_DESC">
+					<option value="style1">JT_PLAYLIST_STYLE1</option>
+					<option value="style2">JT_PLAYLIST_STYLE2</option>
+					<option value="customstyle">JT_PLAYLIST_CUSTOMSTYLE</option>
+				</field>
+			<field name="modulebackground" type="color" default="#1e2022" format="hex"  showon="modulestyle:customstyle"  label="JT_PLAYLIST_MODULE_BACKGROUND" description="JT_PLAYLIST_MODULE_BACKGROUND_DESC" />
+			<field name="PlayListBg1" type="color" default="#33383d" format="hex" showon="modulestyle:customstyle" label="JT_PLAYLIST_PLAYLIST_BACKGROUND1" description="JT_PLAYLIST_PLAYLIST_BACKGROUND1_DESC" />
+			<field name="PlayListBg2" type="color" default="#1c1e22" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_PLAYLIST_BACKGROUND2" description="JT_PLAYLIST_PLAYLIST_BACKGROUND2_DESC" />
+			<field name="ButtonBg1" type="color" default="#ededed" format="hex" showon="modulestyle:customstyle" label="JT_PLAYLIST_PLAYLIST_BUTTONBG1" description="JT_PLAYLIST_PLAYLIST_BUTTONBG1_DESC" />
+			<field name="ButtonBg2" type="color" default="#dedede" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_PLAYLIST_BUTTONBG2" description="JT_PLAYLIST_PLAYLIST_BUTTONBG2_DESC" />
+			<field name="ButtonTextColor" type="color" default="#68caf7" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_PLAYLIST_BUTTONTEXTCOLOR" description="JT_PLAYLIST_PLAYLIST_BUTTONTEXTCOLOR_DESC" />
+			<field name="ButtonBorderRad" type="text" default="100%" showon="modulestyle:customstyle" label="JT_PLAYLIST_BUTTON_BORDERRADIUS" description="JT_PLAYLIST_BUTTON_BORDERRADIUS_DESC" />
+			<field name="ProgressbarbG" type="color" default="#5f5f5f" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_PROGRESSBAR_BACKGROUND" description="JT_PLAYLIST_PROGRESSBAR_BACKGROUND_DESC" />
+			<field name="ProgressbG" type="color" default="#79d9f2" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_PROGRESSBAR_BACKGROUND" description="JT_PLAYLIST_PROGRESSBAR_BACKGROUND_DESC" />
+			<field name="PlaylistItemBorderBottom" type="text" default="1px solid #33393f" showon="modulestyle:customstyle" label="JT_PLAYLIST_ITEM_BORDER_BOTTOM" description="JT_PLAYLIST_ITEM_BORDER_BOTTOM_DESC" />
+			<field name="PlaylistActiveBg" type="color" default="#121315" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_ACTIVE_BG" description="JT_PLAYLIST_ACTIVE_BG_DESC" />
+		<field name="PlaylistActiveColor" type="color" default="#ffffff" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_ACTIVE_COLOR" description="JT_PLAYLIST_ACTIVE_COLOR_DESC" />
+		<field name="PlaylistActiveBorder" type="text" default="1px solid #040404" showon="modulestyle:customstyle" label="JT_PLAYLIST_ACTIVE_ITEM_BORDER" description="JT_PLAYLIST_ACTIVE_ITEM_BORDER_DESC" />
+		<field name="PlaylistActiveBorderRad" type="text" default="5px" showon="modulestyle:customstyle" label="JT_PLAYLIST_ACTIVE_ITEM_BORDERRADIUS" description="JT_PLAYLIST_ACTIVE_ITEM_BORDERRADIUS_DESC" />
+				<field name="text_color" type="color" default="#999999" format="hex"  showon="modulestyle:customstyle" label="JT_PLAYLIST_TEXT_COLOR" description="JT_PLAYLIST_TEXT_COLOR_DESC" />
+			<field name="PlaylistHeight" type="text" default="auto" label="JT_PLAYLIST_HEIGHT" description="JT_PLAYLIST_HEIGHT_DESC" />
+				<field name="ShowShuffle" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWSHUFFLE" description="JT_PLAYLIST_SHOWSHUFFLE_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowPrev" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWPREV" description="JT_PLAYLIST_SHOWPREV_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowNext" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWNEXT" description="JT_PLAYLIST_SHOWNEXT_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowRepeat" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWREPEAT" description="JT_PLAYLIST_SHOWREPEAT_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="ShowStop" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWSTOP" description="JT_PLAYLIST_SHOWSTOP_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowAutoplay" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWAUTOPLAY" description="JT_PLAYLIST_SHOWAUTOPLAY_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+					</field>
+				<field name="ShowProgressBar" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWPROGRESSBAR" description="JT_PLAYLIST_SHOWPROGRESSBAR_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowDuration" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWDURATION" description="JT_PLAYLIST_SHOWDURATION_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				
+				<field name="ShowAudioImage" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWAUDIOIMAGE" description="JT_PLAYLIST_SHOWAUDIOIMAGE_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowAudioInfo" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_SHOWAUDIOINFO" description="JT_PLAYLIST_SHOWAUDIOINFO_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="ShowAudiDesc" type="radio" class="btn-group"  default="0" label="JT_PLAYLIST_SHOWAUDIODESCRIPTION" description="JT_PLAYLIST_SHOWAUDIODESCRIPTION_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="thumb_width" type="text" label="JT_PLAYLIST_THUMBWIDTH" default="100%" description="JT_PLAYLIST_THUMBWIDTH_DESC">
+					<filter type="integer" />
+				</field>
+				<field name="thumb_height" type="text" label="JT_PLAYLIST_THUMBHEIGHT" default="220px" description="JT_PLAYLIST_THUMBHEIGHT_DESC">
+					<filter type="integer" />
+				</field>
+				<field name="ThumbBorderRad" type="text" default="0px" label="JT_PLAYLIST_THUMB_BORDERRADIUS" description="JT_PLAYLIST_THUMB_BORDERRADIUS_DESC" />
+				<field name="ShowAlbumInfo" type="radio" class="btn-group"  default="0" label="JT_PLAYLIST_SHOWALBUMINFO" description="JT_PLAYLIST_SHOWALBUMINFO_DESC">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="AlbumInfo" type="textarea" default="Album Information Here" label="JT_PLAYLIST_ALBUMINFO" filter="raw" description="JT_PLAYLIST_ALBUMINFO_DESC" />	
+				</fieldset>
+				<fieldset name="JT_PLAYLIST_ADD_ITEMS" label="JT_PLAYLIST_ADD_ITEMS">
+					<field name="Link-Desc" type="note" label="JT_PLAYLIST_ADD_ITEMS_DESCRIPTION" description="" class="" close="true" />
+
+				<field name="music_items" type="subform" formsource="modules/mod_jt_playlist/field/music_items.xml" class="advancedSelect" min="1" max="50" multiple="true" layout="joomla.form.field.subform.repeatable" groupByFieldset="true" label="JT_PLAYLIST_ADD_ITEMS" description="JT_PLAYLIST_ADD_ITEMS_DESC" />
+			</fieldset>
+			<fieldset name="advanced">
+		<field name="moduleclass_sfx" type="text" default="" label="MODULE_CLASS_SUFFIX" description="MODULE_CLASS_SUFFIX_DESC" />
+		<field name="layout" type="modulelayout" class="form-select" label="JFIELD_ALT_LAYOUT_LABEL" description="JFIELD_ALT_MODULE_LAYOUT_DESC" />
+	<field name="cache" type="radio" class="btn-group"  default="1" label="JT_PLAYLIST_CACHE" description="JT_PLAYLIST_CACHE">
+					<option value="1">JT_PLAYLIST_USE_GLOBAL</option>
+					<option value="0">JNO</option>
+				</field>
+				<field name="cache_time" type="text" default="900" label="COM_MODULES_FIELD_CACHE_TIME_LABEL" description="COM_MODULES_FIELD_CACHE_TIME_LABEL" />
+			</fieldset>			
+		</fields>
+	</config>
+</extension>
