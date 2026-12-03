@@ -11,9 +11,9 @@ TFT Field Guide is an unofficial Teamfight Tactics fan site based on the Into th
 5. In the Gallery, open any champion portrait and choose Easy (3×3), Normal (4×4), or Hard (5×5). Back to portrait returns to the full-size image.
 6. In Joomla Administrator, show Content → Articles, Components → Banners, Content → Site Modules, and System → Site Template Styles.
 
-Champion Gallery is a custom Joomla module. The Team Builder article embeds the original standalone PHP app, which stores compositions in the Joomla project database. Field Guide is the active custom site template. Joomla's Banners component and module supply the homepage banner.
+[Phoca Gallery](https://www.phoca.cz/phocagallery) supplies the Gallery page. Manage its portraits and category under Components → Phoca Gallery. The Team Builder article embeds the original standalone PHP app, which stores compositions in the Joomla project database. Cassiopeia is the default site template. It displays the Phoca component and uses its standard module positions for the menu, banner, search controls, and soundtrack. Cassiopeia’s user.css provides styling for the banner, gallery, and builder frame. Joomla's Banners component and module supply the homepage banner.
 
-[Geek Sliding Puzzle](https://www.joomlageek.com/free-product/module-geek-puzzle) powers the sliding puzzle inside the Gallery’s portrait viewer.
+[Geek Sliding Puzzle](https://www.joomlageek.com/free-product/module-geek-puzzle) powers the sliding puzzle inside the Gallery’s portrait viewer. The Portrait Puzzle Controls module reads Phoca’s image link and title, opens the full-size local original, and passes that URL and the selected grid size to Geek Puzzle.
 
 Regular Labs’ [What? Nothing!](https://regularlabs.com/whatnothing) plugin is installed and enabled. It intentionally adds no visible feature.
 

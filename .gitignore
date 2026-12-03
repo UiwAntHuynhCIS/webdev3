@@ -10,6 +10,7 @@
 /joomla/images/*
 !/joomla/images/champions/
 !/joomla/images/music/
+!/joomla/images/phocagallery/
 /joomla/images/champions/*.png
 !/joomla/modules/
 /joomla/modules/*
@@ -21,3 +22,14 @@
 /joomla/templates/*
 !/joomla/templates/fieldguide/
 !/joomla/tools/
+!/joomla/media/
+/joomla/media/*
+!/joomla/media/templates/
+/joomla/media/templates/*
+!/joomla/media/templates/site/
+/joomla/media/templates/site/*
+!/joomla/media/templates/site/cassiopeia/
+/joomla/media/templates/site/cassiopeia/*
+!/joomla/media/templates/site/cassiopeia/css/
+/joomla/media/templates/site/cassiopeia/css/*
+!/joomla/media/templates/site/cassiopeia/css/user.css

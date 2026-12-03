@@ -1,0 +1,111 @@
+.container-header {
+    background: #194b54;
+}
+
+.container-header .mod-menu > li.active > a,
+.container-header .mod-menu > li > a:hover,
+.container-header .mod-menu > li > a:focus-visible {
+    color: #ffe0a3;
+}
+
+.banner-lead {
+    display: block;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+    background: linear-gradient(120deg, #142d4e, #235b66);
+    color: #fff;
+    text-decoration: none;
+}
+
+.banner-lead:hover,
+.banner-lead:focus {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.banner-lead strong {
+    display: block;
+    margin-bottom: .4rem;
+    font-size: clamp(1.7rem, 5vw, 3rem);
+}
+
+.intro-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .85rem;
+}
+
+[data-gallery] .tools {
+    margin-bottom: 1rem;
+}
+
+[data-gallery] [hidden],
+#phocagallery .pg-item-box[hidden] {
+    display: none !important;
+}
+
+[data-gallery] .tools label {
+    display: grid;
+    gap: .35rem;
+    max-width: 20rem;
+}
+
+[data-gallery] dialog {
+    width: min(660px, 94vw);
+    padding: 1rem;
+    border: 1px solid var(--border-color, #dfe3e7);
+    border-radius: .5rem;
+    background: var(--body-bg, #fff);
+    color: var(--body-color, #222);
+}
+
+[data-gallery] dialog::backdrop {
+    background: #101a28c9;
+}
+
+[data-gallery] dialog form {
+    display: flex;
+    justify-content: flex-end;
+}
+
+[data-gallery] dialog img {
+    display: block;
+    width: min(100%, 512px);
+    height: auto;
+    max-height: 60vh;
+    margin: .75rem auto;
+    object-fit: contain;
+}
+
+[data-gallery] dialog .puzzle-reference {
+    width: 5rem;
+    margin: .4rem auto;
+}
+
+.gallery-puzzle canvas {
+    display: block;
+    width: min(100%, 512px);
+    height: auto;
+    margin: auto;
+    border: 1px solid var(--border-color, #dfe3e7);
+    border-radius: .35rem;
+    cursor: pointer;
+}
+
+.gallery-difficulty {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin-top: 1rem;
+}
+
+.gallery-difficulty [aria-pressed="true"] {
+    background: var(--template-special-color, #001b4c);
+    color: #fff;
+}
+
+.original-builder {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--border-color, #dfe3e7);
+    border-radius: .35rem;
+}

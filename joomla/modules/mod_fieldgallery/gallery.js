@@ -1,6 +1,10 @@
 let galleryPuzzleCount = 0;
 for (const gallery of document.querySelectorAll('[data-gallery]')) {
-    const entries = [...gallery.querySelectorAll('[data-name]')];
+    const phoca = document.querySelector('#phocagallery.pg-category-view');
+    if (!phoca) continue;
+
+    const selector = 'a.pg-photoswipe-button[data-img-title]';
+    const entries = [...phoca.querySelectorAll(selector)];
     const dialog = gallery.querySelector('dialog');
     const image = dialog.querySelector('img');
     const puzzle = dialog.querySelector('[data-puzzle]');
@@ -42,18 +46,31 @@ for (const gallery of document.querySelectorAll('[data-gallery]')) {
     dialog.addEventListener('close', showPortrait);
     gallery.querySelector('[data-search]').addEventListener('input', event => {
         const query = event.target.value.trim().toLowerCase();
+        let visible = 0;
         for (const entry of entries) {
-            entry.parentElement.hidden = !entry.dataset.name.toLowerCase().includes(query);
+            const matches = entry.dataset.imgTitle.toLowerCase().includes(query);
+            entry.closest('.pg-item-box').hidden = !matches;
+            if (matches) visible++;
         }
-        gallery.querySelector('[data-empty]').hidden = entries.some(entry => !entry.parentElement.hidden);
+        gallery.querySelector('[data-empty]').hidden = visible > 0;
     });
-    for (const entry of entries) {
-        entry.addEventListener('click', () => {
-            showPortrait();
-            image.src = entry.querySelector('img').src;
-            image.alt = entry.dataset.name;
-            dialog.querySelector('h2').textContent = entry.dataset.name;
-            dialog.showModal();
-        });
-    }
+    phoca.addEventListener('click', event => {
+        const link = event.target.closest('a.pg-photoswipe-button, a.pg-photoswipe-button-copy');
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const entry = link.closest('.pg-item-box')?.querySelector(selector);
+        if (!entry) return;
+
+        event.preventDefault();
+        event.stopPropagation();
+        const source = new URL(entry.href);
+        if (source.origin === window.location.origin) {
+            // Phoca's PhotoSwipe link targets a large thumbnail. Use its local original for the board.
+            source.pathname = source.pathname.replace(/\/thumbs\/phoca_thumb_l_([^/]+)$/, '/$1');
+        }
+        showPortrait();
+        image.src = source.href;
+        image.alt = entry.dataset.imgTitle;
+        dialog.querySelector('h2').textContent = image.alt;
+        dialog.showModal();
+    }, true);
 }
